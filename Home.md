@@ -1,11 +1,11 @@
 # Flecha Cangreja
 
-Flecha cangreja es un emprendimiento de la familia cuyo nacimiento nace de la necesidad de costear los estudios y viaje de egresados de mi hermana. Empezó con la venta de manualidades en porcelana y arcilla, y piedras preciosas traidas de las Cataratas del Iguazú. Hoy en día fue mutando y transformandose en un multiruburo. 
+Flecha cangreja es un emprendimiento de la familia cuyo nacimiento nace de la necesidad de costear los estudios y viaje de egresados de mi hermana. Empezó con la venta de manualidades en porcelana y arcilla, y piedras preciosas traídas de las Cataratas del Iguazú. Hoy en día fue mutando y transformándose en un multiruburo.
 
 
 ## El desarrollo del sitio
 
-El sitio fue generado como trabajo final del Curso de ReactJS de Coderhouse. En este momento es una version preeliminar para poder cumplir con los requisitos del mismo para obtener el certificado. De ahora en más, pasará a ser un desafio personal en el cual deberé ir mejorarndo y agregando funcionalidades para que en un futuro pase a ser un sitio de producción. 
+El sitio fue generado como trabajo final del Curso de ReactJS de Coderhouse. En este momento es una versión preliminar para poder cumplir con los requisitos del mismo para obtener el certificado. De ahora en más, pasará a ser un desafío personal en el cual deberé ir mejorando y agregando funcionalidades para que en un futuro pase a ser un sitio de producción.
 
 
 ## Dependencias
@@ -30,7 +30,7 @@ Para poder ejecutar el proyecto, debes tener instalado [Node.js](https://nodejs.
 git clone https://github.com/ltaralli/EntregaFinal-Taralli
 ``
 
-2. Abri el proyecto en la carpeta raiz y ejecutar en la terminal:
+2. Abre el proyecto en la carpeta raíz y ejecutar en la terminal:
 >``
 npm i
 ``
